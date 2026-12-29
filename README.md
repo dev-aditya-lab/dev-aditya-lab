@@ -16,7 +16,7 @@
 - 🌱 Currently learning **Backend, Node.js, and cloud-native deployment**
 - 🔭 Exploring **Java, Python, FastAPI, and Docker**
 - 💬 Ask me about **React.js, JavaScript, and UI engineering**
-- 📫 Reach me at **hello@devaditya.dev**
+- 📫 Reach me at **hello@theaditya.in**
 - ⚡ Fun fact: **i am not funny**
 
   <div align="center">
